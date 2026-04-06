@@ -1,5 +1,5 @@
 # 🏦 Bank Loan Report — Tableau Dashboard
-Financel Domain Tableau project
+Finance Domain Tableau project
 
 An interactive Tableau dashboard project for monitoring and analysing bank lending performance. The report covers KPI tracking, loan quality segmentation (Good vs. Bad loans), regional breakdowns, and borrower profile analysis — all built on real-world-style financial loan data.
 
